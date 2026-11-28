@@ -354,11 +354,10 @@ img, video { max-width: 100%; }
 }
 
 .top-cover {
-  background-image: linear-gradient(#fff, #fff);
-  background-size: 100% 8.69%;
-  background-position: bottom;
-  background-repeat: no-repeat;
-  overflow: clip;
+  background: linear-gradient(to bottom, #080808 91.31%, white 91.31%);
+  overflow-x: clip;
+  position: relative;
+  z-index: 1;
 }
 
 .top-cover > .container,
@@ -711,6 +710,21 @@ img, video { max-width: 100%; }
   line-height: 1.333;
 }
 
+.count-window {
+  display: inline-grid;
+  overflow: clip;
+  vertical-align: bottom;
+  font-variant-numeric: tabular-nums;
+}
+.count-window > span { grid-area: 1 / 1; }
+.count-width { visibility: hidden; }
+.count-track {
+  position: relative;
+  height: 1em;
+  line-height: 1;
+}
+.count-track > span { display: block; height: 1em; }
+
 .top-directory {
   padding-block: 48px 42px;
 }
@@ -849,7 +863,7 @@ img, video { max-width: 100%; }
 
 @media (max-width: 960px) {
   .top-cover {
-    background-image: none;
+    background: #080808;
   }
 
   .top-cover-stage {

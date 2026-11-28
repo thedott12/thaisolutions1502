@@ -1,16 +1,24 @@
-<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="312.112" height="696.701" viewBox="0 0 312.112 696.701" fill="none" xmlns="http://www.w3.org/2000/svg">
-<g id="Group">
-<path id="Vector" d="M0.211484 531.578C95.3315 487.178 177.331 228.178 300.331 165.278" stroke="#E2DFD8"/>
-<path id="Vector_2" d="M15.2115 546.578C110.331 472.178 192.331 213.178 300.331 150.278" stroke="#E2DFD8"/>
-<path id="Vector_3" d="M30.2115 561.578C125.331 457.178 207.331 198.178 300.331 135.278" stroke="#E2DFD8"/>
-<path id="Vector_4" d="M45.2115 576.578C140.331 442.178 222.331 183.178 300.331 120.278" stroke="#E2DFD8"/>
-<path id="Vector_5" d="M60.2115 591.578C155.331 427.178 237.331 168.178 300.331 105.278" stroke="#E2DFD8"/>
-<path id="Vector_6" d="M75.2115 606.578C170.331 412.178 252.331 153.178 300.331 90.2777" stroke="#E2DFD8"/>
-<path id="Vector_7" d="M90.2115 621.578C185.331 397.178 267.331 138.178 300.331 75.2777" stroke="#E2DFD8"/>
-<path id="Vector_8" d="M105.211 636.578C200.331 382.178 282.331 123.178 300.331 60.2777" stroke="#E2DFD8"/>
-<path id="Vector_9" d="M120.211 651.578C215.331 367.178 297.331 108.178 300.331 45.2777" stroke="#E2DFD8"/>
-<path id="Vector_10" d="M135.211 666.578C230.331 352.178 312.331 93.1777 300.331 30.2777" stroke="#E2DFD8"/>
-<path id="Vector_11" d="M150.211 681.578C245.331 337.178 327.331 78.1777 300.331 15.2777" stroke="#E2DFD8"/>
-<path id="Vector_12" d="M165.211 696.578C260.331 322.178 342.331 63.1777 300.331 0.277655" stroke="#E2DFD8"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="312.112" height="696.701" viewBox="0 0 100 100" preserveAspectRatio="none" fill="none" stroke="#E2DFD8" stroke-width="1">
+  <path d="M -45.00 104 C 80.00 76 -15.00 57 43.00 46 S 47.00 18 76.00 -5" vector-effect="non-scaling-stroke"/>
+  <path d="M -41.67 104 C 82.14 76 -11.43 57 44.05 46 S 50.52 18 79.52 -5" vector-effect="non-scaling-stroke"/>
+  <path d="M -38.33 104 C 84.29 76 -7.86 57 45.10 46 S 54.05 18 83.05 -5" vector-effect="non-scaling-stroke"/>
+  <path d="M -35.00 104 C 86.43 76 -4.29 57 46.14 46 S 57.57 18 86.57 -5" vector-effect="non-scaling-stroke"/>
+  <path d="M -31.67 104 C 88.57 76 -0.71 57 47.19 46 S 61.10 18 90.10 -5" vector-effect="non-scaling-stroke"/>
+  <path d="M -28.33 104 C 90.71 76 2.86 57 48.24 46 S 64.62 18 93.62 -5" vector-effect="non-scaling-stroke"/>
+  <path d="M -25.00 104 C 92.86 76 6.43 57 49.29 46 S 68.14 18 97.14 -5" vector-effect="non-scaling-stroke"/>
+  <path d="M -21.67 104 C 95.00 76 10.00 57 50.33 46 S 71.67 18 100.67 -5" vector-effect="non-scaling-stroke"/>
+  <path d="M -18.33 104 C 97.14 76 13.57 57 51.38 46 S 75.19 18 104.19 -5" vector-effect="non-scaling-stroke"/>
+  <path d="M -15.00 104 C 99.29 76 17.14 57 52.43 46 S 78.71 18 107.71 -5" vector-effect="non-scaling-stroke"/>
+  <path d="M -11.67 104 C 101.43 76 20.71 57 53.48 46 S 82.24 18 111.24 -5" vector-effect="non-scaling-stroke"/>
+  <path d="M -8.33 104 C 103.57 76 24.29 57 54.52 46 S 85.76 18 114.76 -5" vector-effect="non-scaling-stroke"/>
+  <path d="M -5.00 104 C 105.71 76 27.86 57 55.57 46 S 89.29 18 118.29 -5" vector-effect="non-scaling-stroke"/>
+  <path d="M -1.67 104 C 107.86 76 31.43 57 56.62 46 S 92.81 18 121.81 -5" vector-effect="non-scaling-stroke"/>
+  <path d="M 1.67 104 C 110.00 76 35.00 57 57.67 46 S 96.33 18 125.33 -5" vector-effect="non-scaling-stroke"/>
+  <path d="M 5.00 104 C 112.14 76 38.57 57 58.71 46 S 99.86 18 128.86 -5" vector-effect="non-scaling-stroke"/>
+  <path d="M 8.33 104 C 114.29 76 42.14 57 59.76 46 S 103.38 18 132.38 -5" vector-effect="non-scaling-stroke"/>
+  <path d="M 11.67 104 C 116.43 76 45.71 57 60.81 46 S 106.90 18 135.90 -5" vector-effect="non-scaling-stroke"/>
+  <path d="M 15.00 104 C 118.57 76 49.29 57 61.86 46 S 110.43 18 139.43 -5" vector-effect="non-scaling-stroke"/>
+  <path d="M 18.33 104 C 120.71 76 52.86 57 62.90 46 S 113.95 18 142.95 -5" vector-effect="non-scaling-stroke"/>
+  <path d="M 21.67 104 C 122.86 76 56.43 57 63.95 46 S 117.48 18 146.48 -5" vector-effect="non-scaling-stroke"/>
+  <path d="M 25.00 104 C 125.00 76 60.00 57 65.00 46 S 121.00 18 150.00 -5" vector-effect="non-scaling-stroke"/>
 </svg>
