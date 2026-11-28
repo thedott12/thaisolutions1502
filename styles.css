@@ -492,6 +492,16 @@ img, video { max-width: 100%; }
   rotate: -18deg;
 }
 
+@media (any-hover: hover) and (any-pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .top-book {
+    --travel: 8px;
+    translate: calc(var(--cursor-x, 0) * var(--travel)) calc(var(--cursor-y, 0) * var(--travel));
+    transition: translate 260ms cubic-bezier(.2, .75, .25, 1);
+  }
+  .top-book-japanese { --travel: 15px; }
+  .top-book-thai { --travel: 24px; }
+}
+
 .top-book-label,
 .top-book-spine {
   display: flex;
