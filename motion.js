@@ -35,34 +35,65 @@ const cover = document.querySelector(".top-cover");
 const stack = cover.querySelector(".top-books");
 const canFollow = matchMedia("(any-hover: hover) and (any-pointer: fine) and (prefers-reduced-motion: no-preference)");
 
-function followMouse(event) {
-  if (event.pointerType !== "mouse") return;
+const header = document.querySelector(".top-masthead");
+let pointerFrame = 0;
+let pointerX = 0;
+let pointerY = 0;
+let overIntro = false;
+
+function moveLayers() {
+  pointerFrame = 0;
+  root.style.setProperty("--ribbon-x", (24 * (pointerX / innerWidth - .5)) + "px");
+  root.style.setProperty("--ribbon-y", (32 * (pointerY / innerHeight - .5)) + "px");
+
+  if (!overIntro) {
+    stack.style.removeProperty("--cursor-x");
+    stack.style.removeProperty("--cursor-y");
+    return;
+  }
+
   const bounds = stack.getBoundingClientRect();
-  const axis = (point, start, size) => Math.max(-1, Math.min(1, 2 * (point - start) / size - 1));
-  stack.style.setProperty("--cursor-x", axis(event.clientX, bounds.left, bounds.width));
-  stack.style.setProperty("--cursor-y", axis(event.clientY, bounds.top, bounds.height));
+  const radius = Math.max(100, bounds.width / 2);
+  const dx = (pointerX - bounds.left - bounds.width / 2) / radius;
+  const dy = (pointerY - bounds.top - bounds.height / 2) / radius;
+  // Peaks one radius from the centre, then gradually returns towards rest.
+  const gain = 2 / (1 + dx * dx + dy * dy);
+  stack.style.setProperty("--cursor-x", dx * gain);
+  stack.style.setProperty("--cursor-y", dy * gain);
 }
 
-function centerCards() {
+function followMouse(event) {
+  if (event.pointerType !== "mouse") return;
+  pointerX = event.clientX;
+  pointerY = event.clientY;
+  overIntro = cover.contains(event.target) || header.contains(event.target);
+  if (!pointerFrame) pointerFrame = requestAnimationFrame(moveLayers);
+}
+
+function restLayers() {
+  cancelAnimationFrame(pointerFrame);
+  pointerFrame = 0;
+  root.style.removeProperty("--ribbon-x");
+  root.style.removeProperty("--ribbon-y");
   stack.style.removeProperty("--cursor-x");
   stack.style.removeProperty("--cursor-y");
 }
 
-function configureCards() {
-  centerCards();
+function configurePointerMotion() {
+  restLayers();
   if (canFollow.matches) {
-    cover.addEventListener("pointermove", followMouse);
-    cover.addEventListener("pointerleave", centerCards);
-    window.addEventListener("blur", centerCards);
+    document.addEventListener("pointermove", followMouse, { passive: true });
+    root.addEventListener("pointerleave", restLayers);
+    window.addEventListener("blur", restLayers);
   } else {
-    cover.removeEventListener("pointermove", followMouse);
-    cover.removeEventListener("pointerleave", centerCards);
-    window.removeEventListener("blur", centerCards);
+    document.removeEventListener("pointermove", followMouse);
+    root.removeEventListener("pointerleave", restLayers);
+    window.removeEventListener("blur", restLayers);
   }
 }
 
-canFollow.addEventListener("change", configureCards);
-configureCards();
+canFollow.addEventListener("change", configurePointerMotion);
+configurePointerMotion();
 
 // Keep the final values in the HTML. Only replace the digits during their first entrance.
 function rollNumber(figure) {

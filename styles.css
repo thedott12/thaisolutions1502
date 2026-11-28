@@ -34,6 +34,14 @@ h1, h2, h3, h4, p, figure, blockquote, ul, ol, dl, dd { margin: 0; }
 button, input, select, textarea { font: inherit; }
 a { color: inherit; }
 img, video { max-width: 100%; }
+.top-cover-orbit img, .course-prices__orbit img, .end-orbit img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  mask-image: linear-gradient(to bottom, transparent, black 14%, black 84%, transparent);
+  translate: var(--ribbon-x, 0px) calc(var(--orbit-shift, 0px) + var(--ribbon-y, 0px));
+  transition: translate 360ms cubic-bezier(.22,.7,.25,1);
+}
 .container { width: min(1400px, calc(100% - 2 * clamp(1rem, 3vw, 3rem))); margin-inline: auto; }
 :focus-visible { outline: 3px solid #2374d9; outline-offset: 3px; }
 @media (prefers-reduced-motion: reduce) {
@@ -404,28 +412,16 @@ img, video { max-width: 100%; }
 .top-cover-orbit {
   position: absolute;
   z-index: -1;
-  inset-inline-start: -242px;
-  inset-block-start: 34.524%;
-  inline-size: 196px;
-  block-size: 220px;
-  opacity: .22;
-  overflow: clip;
+  inset-inline-start: clamp(-260px, calc((100vw - 100%) / -2 - 80px), -50px);
+  inset-block-start: 27%;
+  width: clamp(145px, 18vw, 340px);
+  height: 60%;
+  opacity: .38;
   pointer-events: none;
 }
 
-.top-cover-orbit img {
-  position: absolute;
-  inset: -184.8px auto auto -88.2px;
-  inline-size: 361.437px;
-  block-size: 548.169px;
-  max-inline-size: none;
-}
 
-@media (prefers-reduced-motion: no-preference) {
-  .top-cover-orbit {
-    translate: 0 var(--orbit-shift, 0px);
-  }
-}
+
 
 .top-spark {
   position: absolute;
@@ -897,7 +893,8 @@ img, video { max-width: 100%; }
   }
 
   .top-cover-orbit {
-    display: none;
+    inset-inline-start: -6rem;
+    opacity: .16;
   }
 
   .top-books {
@@ -1088,23 +1085,14 @@ img, video { max-width: 100%; }
 .course-prices__orbit {
   position: absolute;
   z-index: -1;
-  inset: 0 auto 0 0;
-  inline-size: max(0px, (100% - 1400px) / 2);
-  max-inline-size: 260px;
-  max-block-size: 1036px;
-  overflow: clip;
+  inset: 8% auto auto -6%;
+  width: clamp(130px, 21vw, 390px);
+  height: 78%;
+  opacity: .24;
   pointer-events: none;
+  transform: scaleX(-1);
 }
 
-.course-prices__orbit img {
-  position: absolute;
-  inset-block-start: -473px;
-  inset-inline-end: -117px;
-  inline-size: 484.616px;
-  max-inline-size: none;
-  block-size: auto;
-  transform: translateY(var(--orbit-shift, 0px)) scaleX(-1);
-}
 
 .course-prices__title,
 .visa-guide h2,
@@ -1885,24 +1873,15 @@ img, video { max-width: 100%; }
   pointer-events: none;
 }
 
-.end-orbit img {
-  position: absolute;
-  display: block;
-  max-width: none;
-  translate: 0 var(--orbit-shift, 0px);
-}
 
 .end-orbit-location {
-  top: 110px;
-  left: calc(50% + 769px);
-  width: 164px;
-  height: 370px;
+  top: 2%;
+  right: -5%;
+  width: clamp(140px, 22vw, 385px);
+  height: 98%;
+  opacity: .28;
 }
 
-.end-orbit-location img {
-  top: -53.59%;
-  left: -45%;
-}
 
 .end-journal {
   --end-heading-size: 3.875rem;
@@ -2274,17 +2253,14 @@ img, video { max-width: 100%; }
 }
 
 .end-orbit-footer {
-  top: -150px;
-  left: 0;
-  width: 250px;
-  height: 884px;
+  top: -5%;
+  left: -5%;
+  width: clamp(160px, 23vw, 440px);
+  height: 115%;
+  opacity: .22;
   transform: scaleX(-1);
 }
 
-.end-orbit-footer img {
-  top: -65.9%;
-  left: -25.77%;
-}
 
 @media (max-width: 1050px) {
   .end-footer-grid {
