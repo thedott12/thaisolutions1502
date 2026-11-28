@@ -83,7 +83,7 @@ img, video { max-width: 100%; }
   align-items: center;
   justify-content: space-between;
   min-height: 84px;
-  gap: clamp(18px, 3.35vw, 65px);
+  gap: clamp(18px, 10vw - 7.5rem, 65px);
   padding-block: 18px 17px;
   border-block-end: 1px solid #282828;
   font-family: "DM Sans", sans-serif;
@@ -1752,6 +1752,23 @@ img, video { max-width: 100%; }
   font-weight: 700;
 }
 
+.end-section-heading a,
+.end-location-links a,
+.end-journal-row a,
+.end-reviews-rating,
+.end-footer-grid a {
+  text-decoration: none;
+}
+
+.end-section-heading a:hover,
+.end-location-links a:hover,
+.end-journal-row a:hover,
+.end-reviews-rating:hover,
+.end-footer-grid a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
 .end-gallery,
 .end-location {
   --end-heading-size: 3.125rem;
@@ -1914,6 +1931,7 @@ img, video { max-width: 100%; }
   margin: 0;
   font: 700 clamp(1.1rem, 2.1vw, 2rem) / 1.125 "Archivo", sans-serif;
   letter-spacing: -0.022em;
+  text-wrap: pretty;
 }
 
 .end-journal-read {
@@ -2251,6 +2269,10 @@ img, video { max-width: 100%; }
 
   .end-footer-contact {
     grid-column: span 2;
+  }
+
+  .end-orbit-footer {
+    opacity: 0.25;
   }
 }
 
